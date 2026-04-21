@@ -1,0 +1,15 @@
+# Мои временные файлы
+schema.html
+docx_text.txt
+final_copy.docx
+
+# Отчёты
+*.pdf
+*.docx
+
+# Word lock files
+~$*
+~WRL*.tmp
+
+# OpenServer / системное
+.env
